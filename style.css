@@ -1,0 +1,75 @@
+/* General Styling */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+}
+
+/* Header Section */
+.hero-section{
+    background: linear-gradient(rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url('https://picsum.photos/1600/800');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color:white;
+}
+
+.hero-content{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:85vh;
+}
+
+.hero-content h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:1.2rem;
+    margin-bottom:20px;
+}
+
+/* Product Cards */
+.product-card{
+    transition:0.3s;
+    border:none;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.product-card:hover{
+    transform:translateY(-8px);
+}
+
+.product-card img{
+    height:200px;
+    object-fit:cover;
+}
+
+/* Footer */
+.footer{
+    background:#222;
+    color:white;
+    padding:20px;
+}
+
+/* Responsive Design */
+@media(max-width:768px){
+
+    .hero-content h1{
+        font-size:2rem;
+    }
+
+    .hero-content p{
+        font-size:1rem;
+    }
+
+}
